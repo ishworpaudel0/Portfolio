@@ -1,0 +1,28 @@
+.Header-component {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.Header-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #1e293b;
+  margin: 0;
+}
+
+.Header-description {
+  color: #64748b;
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* The purple bar under the description */
+.Header-component::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 6px;
+  background: #7c3aed;
+  margin: 25px auto 0;
+  border-radius: 10px;
+}

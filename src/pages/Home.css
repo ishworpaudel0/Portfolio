@@ -1,0 +1,19 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile-img {
+    /* Important: width and height must be identical for a circle */
+    width: 280px !important; 
+    height: 280px !important;
+    
+    border-radius: 50% !important; /* Forces the circle shape */
+    object-fit: cover !important;  /* Prevents image stretching */
+    
+    border: 8px solid #7c3aed !important; /* Thick purple border */
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.3);
+    margin-top: 20px;
+}

@@ -1,0 +1,40 @@
+/* Apply this same logic to Home.css, About.css, and Contact.css */
+.home-container, .about-container, .contact-container {
+    background: #ffffff;
+    border: 1px solid #e5e7eb; /* The main border */
+    border-radius: 24px;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.user-name {
+    font-size: 2.5rem;
+    color: #7c3aed;
+    margin: 1.5rem 0;
+}
+
+
+
+/* Contact Specific Styles */
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    color: #7c3aed;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #7c3aed;
+    border-radius: 12px;
+}
+
+.social-links a:hover {
+    background: #7c3aed;
+    color: white;
+}
